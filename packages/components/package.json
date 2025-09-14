@@ -1,0 +1,29 @@
+{
+  "name": "@repo/components",
+  "version": "0.0.0",
+  "exports": {
+    ".": "./src/index.ts",
+    "./prompt": "./src/prompt.tsx",
+    "./chat": "./src/chat.tsx"
+  },
+  "license": "MIT",
+  "scripts": {
+    "lint": "eslint \"**/*.ts\" \"**/*.tsx\""
+  },
+  "dependencies": {
+    "lucide-react": "0.544.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@repo/eslint-config": "workspace:*",
+    "@repo/typescript-config": "workspace:*",
+    "@tailwindcss/postcss": "4.1.13",
+    "@types/react": "^19.0.1",
+    "@types/react-dom": "^19.0.2",
+    "autoprefixer": "10.4.21",
+    "eslint": "^8.57.0",
+    "tailwindcss": "4.1.13",
+    "typescript": "5.5.4"
+  }
+}
