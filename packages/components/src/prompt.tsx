@@ -1,5 +1,6 @@
 import React, { useState, useRef, useEffect } from "react";
 import { Mic, AudioLines, ArrowUp } from "lucide-react";
+// import "./styles.css";
 
 interface PromptProps {
   placeholder?: string;

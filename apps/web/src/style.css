@@ -1,6 +1,7 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import 'tailwindcss';
+@import '@repo/tailwind-config';
+@import '@repo/email-interceptor/styles.css';
+@import '@repo/components/styles.css';
 
 /* Keep only essential root styles */
 :root {
